@@ -39,7 +39,7 @@ button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .sub{color:var(--soft);margin:10px auto 0;max-width:36ch}
 .boxwrap{position:relative;width:min(340px,78vw);margin:28px auto 8px;aspect-ratio:1/1.02}
 .boxwrap svg{width:100%;height:100%;overflow:visible}
-#giftBtn{all:unset;display:block;cursor:pointer;border-radius:20px}
+#giftBtn{all:unset;display:block;width:100%;text-align:center;cursor:pointer;border-radius:20px}
 #giftBtn:focus-visible{outline:3px solid var(--gold);outline-offset:8px}
 #lid{transform-origin:170px 120px;transition:transform 1s cubic-bezier(.3,1.4,.5,1),opacity 1s}
 .open #lid{transform:translate(70px,-190px) rotate(28deg);opacity:0}
@@ -152,7 +152,7 @@ background-image:repeating-linear-gradient(transparent 0 37px,rgba(34,48,42,.09)
 .wish{min-height:150px;padding:26px 28px;border-radius:18px;background:linear-gradient(135deg,#0f6a4a,#0b5139);border:2px solid var(--gold);box-shadow:0 0 30px rgba(255,201,60,.25);font:italic 600 clamp(22px,3vw,28px)/1.35 "Playfair Display",Georgia,serif;transition:opacity .4s}
 .wish.fade{opacity:0}
 .btn{margin-top:18px;min-height:48px;padding:12px 24px;border-radius:99px;border:0;background:var(--gold);color:#3a2a06;font-weight:800}
-@media(max-width:700px){.globeRow{grid-template-columns:1fr}}
+@media(max-width:700px){.globeRow{grid-template-columns:1fr;text-align:center}.globeRow .lead{margin-inline:auto}}
 </style>
 <section class="band" id="globe">
   <div class="globeRow">
